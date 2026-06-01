@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahabharat AI | Divine Wisdom</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="divine-bg">
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <div class="layout">
+
+        <!-- ── Sidebar ── -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <span class="sidebar-logo">🕉️ Mahabharat AI</span>
+            </div>
+
+            <button class="new-chat-sidebar-btn" id="new-chat-sidebar-btn">
+                <svg viewBox="0 0 24 24" fill="none" width="16" height="16">
+                    <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                New Chat
+            </button>
+
+            <div class="sidebar-section-label">Recents</div>
+
+            <div class="session-list" id="session-list">
+                <div class="no-sessions">No chats yet.<br>Start a new conversation!</div>
+            </div>
+
+            <div class="sidebar-footer">Powered by RAG & Ancient Wisdom</div>
+        </aside>
+
+        <!-- ── Main ── -->
+        <main class="main-panel">
+            <header class="app-header">
+                <h1 class="glow-text">Mahabharat AI</h1>
+                <p class="subtitle">Wisdom from the Eternal Epic</p>
+            </header>
+
+            <section class="chat-card">
+                <div class="chat-header">
+                    <div class="persona-selector">
+                        <button class="persona-btn active" data-persona="krishna">Krishna</button>
+                        <button class="persona-btn" data-persona="karna">Karna</button>
+                        <button class="persona-btn" data-persona="default">Scholar</button>
+                    </div>
+                    <button id="new-chat-btn" title="Start New Chat">
+                        <svg viewBox="0 0 24 24" fill="none" width="16" height="16">
+                            <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>New Chat</span>
+                    </button>
+                </div>
+
+                <div class="chat-messages" id="chat-messages"></div>
+
+                <div class="loading-state" id="loading-state">
+                    <div class="typing-indicator">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <p id="loading-text">Krishna is contemplating...</p>
+                </div>
+
+                <form class="input-area" id="chat-form">
+                    <input type="text" id="user-input" placeholder="Ask about the Mahabharat..." autocomplete="off">
+                    <button type="submit" id="send-btn">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

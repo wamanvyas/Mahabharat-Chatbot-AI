@@ -1,0 +1,15 @@
+# --- Core Framework ---
+fastapi[all]
+uvicorn[standard]
+pydantic-settings
+
+# --- AI/ML ---
+google-generativeai
+sentence-transformers
+faiss-cpu
+numpy
+
+# --- Utilities ---
+python-dotenv
+groq
+rank-bm25
